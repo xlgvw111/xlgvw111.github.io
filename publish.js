@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".whmsheejb.cc");   
-        urls.push(".ciunamhn.cc");  
-        urls.push(".ecyufxazj.cc");    
+        urls.push(".ipocyyde.cc");   
+        urls.push(".whmsheejb.cc");  
+        urls.push(".ciunamhn.cc");    
     
 
 var newestUrls = [];
@@ -50,9 +50,9 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
+    'https://xlgv95.com',
     'https://xlgv94.com',
-    'https://xlgv93.com',
-    'https://xlgv92.com'
+    'https://xlgv93.com'
 ];
 
 // var newestUrls = [
