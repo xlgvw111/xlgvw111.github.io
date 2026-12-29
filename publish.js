@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".ngmobgma.cc");   
-        urls.push(".wvjrmfhwqun.cc");  
-        urls.push(".eozjvlbgom.cc");    
+        urls.push(".ygbdzbpts.cc");   
+        urls.push(".ngmobgma.cc");  
+        urls.push(".wvjrmfhwqun.cc");    
     
 
 var newestUrls = [];
@@ -50,9 +50,9 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
+    'https://xlgv99.com',
     'https://xlgv98.com',
-    'https://xlgv97.com',
-    'https://xlgv96.com'
+    'https://xlgv97.com'
 ];
 
 // var newestUrls = [
